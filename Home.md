@@ -6,3 +6,5 @@ Info and links:
   * https://auth0.com/blog/securing-blazor-webassembly-apps/#Adding-Support-for-Authentication
 * Hosting blazor apps in github
   * https://www.linkedin.com/pulse/publish-blazor-any-webapp-github-pages-free-rikam-palkar/
+* Deploying to github automatically
+  * https://github.com/fernandreu/blazor-pages?tab=readme-ov-file
