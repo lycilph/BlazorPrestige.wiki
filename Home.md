@@ -8,3 +8,4 @@ Info and links:
   * https://www.linkedin.com/pulse/publish-blazor-any-webapp-github-pages-free-rikam-palkar/
 * Deploying to github automatically
   * https://github.com/fernandreu/blazor-pages?tab=readme-ov-file
+  * https://dev.to/madhust/how-to-publish-blazor-webassembly-application-to-github-pages-using-github-action-54h4 (**Current solution**)
