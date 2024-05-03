@@ -1,0 +1,8 @@
+Welcome to the BlazorPrestige wiki!
+
+Info and links:
+* Authentication in a blazor app
+  * https://auth0.com/blog/auth0-authentication-blazor-web-apps/
+  * https://auth0.com/blog/securing-blazor-webassembly-apps/#Adding-Support-for-Authentication
+* Hosting blazor apps in github
+  * https://www.linkedin.com/pulse/publish-blazor-any-webapp-github-pages-free-rikam-palkar/
